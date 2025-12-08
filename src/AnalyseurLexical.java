@@ -68,9 +68,7 @@ public class AnalyseurLexical {
 
             if (c == '#') break;
 
-            // -----------------------------------------
-            //     DÉTECTION OPEN/CLOSE PHP
-            // -----------------------------------------
+            
             if (code.startsWith("<?php", i)) {
                 tokens.add(new String[]{"<?php", "OPEN_Prgrm"});
                 i += 5;
@@ -159,7 +157,7 @@ public class AnalyseurLexical {
                 if (contientIgnoreMN(inner, clePersonnel)) {
                     tokens.add(new String[]{full, "MotClePerso"});
                 } else {
-                    tokens.add(new String[]{full, "STRING_LITERAL"});
+                    tokens.add(new String[]{full, "STRING"});
                 }
 
                 if (!closed) {

@@ -1,6 +1,1 @@
-<?php
-$data = [1, 2, 3];
-foreach ($data as $key => $value) {
-    echo $value;
-}
-?>
+<?php $test = 100€; // Erreur: caractère '€' inconnu foreach ($a as $b) { die; } ?>
